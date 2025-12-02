@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="ro" data-page="galerie">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Galerie foto - Brașov</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <script defer src="scripts/main.js"></script>
+  <script defer src="scripts/gallery.js"></script>
+</head>
+<body class="theme-dark page">
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Logo Brașov">
+        <div>
+          <span>Descoperă</span>
+          <small>Galerie</small>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-page="index">Acasă</a>
+        <a href="atractii.html" data-page="atractii">Atracții</a>
+        <a href="traditii.html" data-page="traditii">Tradiții</a>
+        <a href="galerie.html" data-page="galerie">Galerie</a>
+        <a href="ghid.html" data-page="ghid">Tur ghidat</a>
+        <a href="admin.html" data-page="admin">Admin</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Comută tema">Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1500534314209-a25ddb2bd429?auto=format&fit=crop&w=1600&q=80');">
+      <div class="hero-content">
+        <div class="badge">Momente vizuale</div>
+        <h1>Galerie foto interactivă</h1>
+        <p>Răsfoiește cadre din centrul vechi, trasee montane și festivaluri locale. Poți filtra imaginile după temă și le poți vizualiza pe ecran întreg.</p>
+      </div>
+    </section>
+
+    <section class="section" data-animate>
+      <div class="gallery-filters">
+        <button class="filter-btn active" data-filter="toate">Toate</button>
+        <button class="filter-btn" data-filter="urban">Urban</button>
+        <button class="filter-btn" data-filter="natura">Natură</button>
+        <button class="filter-btn" data-filter="evenimente">Evenimente</button>
+        <button class="filter-btn" data-filter="gastronomie">Gastronomie</button>
+      </div>
+      <div class="gallery-grid" id="galleryGrid">
+        <div class="gallery-item" data-category="urban" data-title="Piața Sfatului">
+          <img src="https://images.unsplash.com/photo-1470246973918-29a93221c455?auto=format&fit=crop&w=900&q=80" alt="Piața Sfatului în lumina serii">
+        </div>
+        <div class="gallery-item" data-category="natura" data-title="Creasta munților">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Creastă montană în Brașov">
+        </div>
+        <div class="gallery-item" data-category="evenimente" data-title="Junii Brașovului">
+          <img src="https://images.unsplash.com/photo-1520698419000-36db46b97a8b?auto=format&fit=crop&w=900&q=80" alt="Junii Brașovului în costum tradițional">
+        </div>
+        <div class="gallery-item" data-category="gastronomie" data-title="Atelier culinar">
+          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=900&q=80" alt="Preparat tradițional transilvănean">
+        </div>
+        <div class="gallery-item" data-category="natura" data-title="Poiana Brașov">
+          <img src="https://images.unsplash.com/photo-1500534314211-5fff6eb2ed9e?auto=format&fit=crop&w=900&q=80" alt="Poiana Brașov iarna">
+        </div>
+        <div class="gallery-item" data-category="urban" data-title="Strada Sforii">
+          <img src="https://images.unsplash.com/photo-1505765050516-f72dcac9c60c?auto=format&fit=crop&w=900&q=80" alt="Strada Sforii îngustă">
+        </div>
+        <div class="gallery-item" data-category="evenimente" data-title="Festival de vară">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Festival în aer liber">
+        </div>
+        <div class="gallery-item" data-category="gastronomie" data-title="Învârtită dulce">
+          <img src="https://images.unsplash.com/photo-1543353071-873f17a7a088?auto=format&fit=crop&w=900&q=80" alt="Desert tradițional cu mere">
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" id="lightbox" aria-label="Imagine mărită">
+    <img src="" alt="Imagine mărită" id="lightboxImg">
+  </div>
+
+  <footer class="footer">
+    © 2025 Brașov Experience · Galerie curată și filtrabilă.
+  </footer>
+</body>
+</html>

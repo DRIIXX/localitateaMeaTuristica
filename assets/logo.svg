@@ -1,0 +1,14 @@
+<svg width="120" height="120" viewBox="0 0 120 120" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+  <title id="title">Logo Brașov</title>
+  <desc id="desc">Silhouette de munte cu punct de poziționare</desc>
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f05d5e"/>
+      <stop offset="100%" stop-color="#3ec7c2"/>
+    </linearGradient>
+  </defs>
+  <rect width="120" height="120" rx="28" fill="#0b0f14"/>
+  <path d="M18 78 L46 42 L66 66 L82 52 L102 78 Z" fill="url(#g)" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+  <circle cx="70" cy="60" r="8" fill="#ffffff" opacity="0.9"/>
+  <path d="M70 72c-6 0-11-5-11-11s5-11 11-11 11 5 11 11-5 11-11 11Z" fill="none" stroke="#0b0f14" stroke-width="3"/>
+</svg>

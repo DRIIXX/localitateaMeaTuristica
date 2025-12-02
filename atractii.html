@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ro" data-page="atractii">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Atracții turistice - Brașov</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <script defer src="scripts/main.js"></script>
+</head>
+<body class="theme-dark page">
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Logo Brașov">
+        <div>
+          <span>Descoperă</span>
+          <small>Atracții</small>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-page="index">Acasă</a>
+        <a href="atractii.html" data-page="atractii">Atracții</a>
+        <a href="traditii.html" data-page="traditii">Tradiții</a>
+        <a href="galerie.html" data-page="galerie">Galerie</a>
+        <a href="ghid.html" data-page="ghid">Tur ghidat</a>
+        <a href="admin.html" data-page="admin">Admin</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Comută tema">Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=80');">
+      <div class="hero-content">
+        <div class="badge">Top de vizitat</div>
+        <h1>Atracții turistice din Brașov</h1>
+        <p>De la zidurile cetății la potecile din Postăvaru, Brașovul îți oferă o colecție de obiective care îmbină cultura, natura și gustul local.</p>
+      </div>
+    </section>
+
+    <section class="section" data-animate>
+      <div class="grid" style="grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 18px;">
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1543357480-c60d40007a6b?auto=format&fit=crop&w=900&q=80" alt="Biserica Neagră din Brașov">
+          <h3>Biserica Neagră</h3>
+          <p class="muted">Cea mai mare biserică gotică din estul Europei, renumită pentru orga impresionantă și colecția de covoare orientale.</p>
+          <span class="badge">Cultural</span>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=900&q=80" alt="Piața Sfatului">
+          <h3>Piața Sfatului</h3>
+          <p class="muted">Inima orașului, cu case colorate, Muzeul de Istorie și o perspectivă perfectă asupra Tâmpei.</p>
+          <span class="badge">Urban</span>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1469474968028-56623f02e42e?auto=format&fit=crop&w=900&q=80" alt="Tâmpa și drumeție montană">
+          <h3>Muntele Tâmpa</h3>
+          <p class="muted">Un traseu lejer sau telecabină până la literele „BRAȘOV”, cu panoramă spectaculoasă asupra centrului vechi.</p>
+          <span class="badge">Outdoor</span>
+        </article>
+        <article class="card">
+          <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=900&q=80" alt="Poiana Brașov iarna">
+          <h3>Poiana Brașov</h3>
+          <p class="muted">Stațiune montană ideală pentru ski, drumeții și seri cu bucate ardelenești în cabane calde.</p>
+          <span class="badge">Alpin</span>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" data-animate>
+      <div class="split panel">
+        <div>
+          <h2>Itinerar recomandat de 1 zi</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <strong>09:00</strong>
+              <p class="muted">Cafea în Piața Sfatului, tur ghidat al Bastionului Țesătorilor și Strada Sforii.</p>
+            </div>
+            <div class="timeline-item">
+              <strong>13:00</strong>
+              <p class="muted">Prânz cu supă ardelenească și tocăniță în Scheii Brașovului.</p>
+            </div>
+            <div class="timeline-item">
+              <strong>15:00</strong>
+              <p class="muted">Urcare pe Tâmpa și fotografii panoramice, apoi vizită la Turnul Alb și Turnul Negru.</p>
+            </div>
+            <div class="timeline-item">
+              <strong>19:30</strong>
+              <p class="muted">Cină la un bistro local și plimbare nocturnă în jurul Bisericii Negre.</p>
+            </div>
+          </div>
+        </div>
+        <div class="map-placeholder" aria-label="Hartă ilustrativă Brașov"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2025 Brașov Experience · Explorează în siguranță.
+  </footer>
+</body>
+</html>

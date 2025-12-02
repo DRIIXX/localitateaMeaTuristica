@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ro" data-page="admin">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panou Admin - Înscrieri tur Brașov</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <link rel="stylesheet" href="styles/admin.css">
+  <script defer src="scripts/main.js"></script>
+  <script defer src="scripts/admin.js"></script>
+</head>
+<body class="theme-dark page">
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Logo Brașov">
+        <div>
+          <span>Descoperă</span>
+          <small>Admin</small>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-page="index">Acasă</a>
+        <a href="atractii.html" data-page="atractii">Atracții</a>
+        <a href="traditii.html" data-page="traditii">Tradiții</a>
+        <a href="galerie.html" data-page="galerie">Galerie</a>
+        <a href="ghid.html" data-page="ghid">Tur ghidat</a>
+        <a href="admin.html" data-page="admin">Admin</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Comută tema">Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1505761671935-60b3a7427bad?auto=format&fit=crop&w=1600&q=80');">
+      <div class="hero-content">
+        <div class="badge">Administrare</div>
+        <h1>Panou administrare înscrieri</h1>
+    </section>
+
+    <section class="section" data-animate>
+      <div class="admin-header">
+        <div class="table-actions">
+          <div class="search-box">
+            🔍
+            <input type="search" id="searchInput" placeholder="Caută după nume sau email">
+          </div>
+          <button class="btn ghost" id="refreshBtn" type="button">Reîncarcă</button>
+          <button class="btn secondary" id="clearAllBtn" type="button">Șterge toate</button>
+        </div>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Nume</th>
+              <th>Email</th>
+              <th>Telefon</th>
+              <th>Data</th>
+              <th>Pers.</th>
+              <th>Tur</th>
+              <th>Mesaj</th>
+              <th>Acțiuni</th>
+            </tr>
+          </thead>
+          <tbody id="entriesBody">
+            <tr>
+              <td colspan="8" class="empty-state">Nu există înscrieri salvate încă.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2025 Brașov Experience · Panou administrativ.
+  </footer>
+</body>
+</html>

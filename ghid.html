@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ro" data-page="ghid">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Înscriere tur ghidat - Brașov</title>
+  <link rel="stylesheet" href="styles/style.css">
+  <script defer src="scripts/main.js"></script>
+  <script defer src="scripts/form.js"></script>
+</head>
+<body class="theme-dark page">
+  <header class="site-header">
+    <div class="nav-bar">
+      <a class="brand" href="index.html">
+        <img src="assets/logo.svg" alt="Logo Brașov">
+        <div>
+          <span>Descoperă</span>
+          <small>Tur ghidat</small>
+        </div>
+      </a>
+      <nav class="main-nav">
+        <a href="index.html" data-page="index">Acasă</a>
+        <a href="atractii.html" data-page="atractii">Atracții</a>
+        <a href="traditii.html" data-page="traditii">Tradiții</a>
+        <a href="galerie.html" data-page="galerie">Galerie</a>
+        <a href="ghid.html" data-page="ghid">Tur ghidat</a>
+        <a href="admin.html" data-page="admin">Admin</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="theme-toggle" id="themeToggle" aria-label="Comută tema">Tema</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1517841905240-472988babdf9?auto=format&fit=crop&w=1600&q=80');">
+      <div class="hero-content">
+        <div class="badge">Rezervă loc</div>
+        <h1>Formular de înscriere la tur ghidat</h1>
+        <p>Completează datele, alege tipul de tur și pregătește-te pentru o experiență autentică în Brașov.</p>
+      </div>
+    </section>
+
+    <section class="section" data-animate>
+      <div class="split">
+        <div class="panel">
+          <h2>Completează formularul</h2>
+          <form id="tour-form" class="form" novalidate>
+            <div class="field">
+              <label for="nume">Nume</label>
+              <input type="text" id="nume" name="nume" placeholder="Popescu" required>
+            </div>
+            <div class="field">
+              <label for="prenume">Prenume</label>
+              <input type="text" id="prenume" name="prenume" placeholder="Ana" required>
+            </div>
+            <div class="field">
+              <label for="email">Email</label>
+              <input type="email" id="email" name="email" placeholder="ana.popescu@email.ro" required>
+            </div>
+            <div class="field">
+              <label for="telefon">Telefon</label>
+              <input type="tel" id="telefon" name="telefon" placeholder="07xx xxx xxx" required>
+            </div>
+            <div class="field">
+              <label for="data">Data vizitei</label>
+              <input type="date" id="data" name="data" required>
+            </div>
+            <div class="field">
+              <label for="persoane">Număr de persoane</label>
+              <input type="number" id="persoane" name="persoane" min="1" max="30" value="2" required>
+            </div>
+            <div class="field">
+              <label for="tip">Tipul turului</label>
+              <select id="tip" name="tip" required>
+                <option value="">Alege...</option>
+                <option value="Cultural">Cultural</option>
+                <option value="Gastronomic">Gastronomic</option>
+                <option value="Ecologic">Ecologic</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="mesaj">Mesaj (opțional)</label>
+              <textarea id="mesaj" name="mesaj" rows="3" placeholder="Prefer să începem dimineața devreme..."></textarea>
+            </div>
+            <div class="actions">
+              <button type="submit" class="btn">Trimite</button>
+              <button type="reset" class="btn ghost">Resetează</button>
+            </div>
+            <p class="note" id="form-note">Toate câmpurile sunt obligatorii, cu excepția mesajului.</p>
+          </form>
+        </div>
+        <div class="panel">
+          <h2>De ce să alegi acest tur?</h2>
+          <ul class="muted">
+            <li>Ghid local acreditat și povești autentice.</li>
+            <li>Trasee sigure și adaptabile grupurilor.</li>
+            <li>Degustări incluse pentru tururile gastronomice.</li>
+            <li>Posibilitate de personalizare a programului.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    © 2025 Brașov Experience · Ne vedem la poalele Tâmpei.
+  </footer>
+</body>
+</html>
